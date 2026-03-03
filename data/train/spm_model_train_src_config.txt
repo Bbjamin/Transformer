@@ -1,0 +1,16 @@
+SentencePiece 训练配置:
+input_file: data/train/in.txt
+output_dir: data/train
+model_prefix: spm_model_train_srg
+vocab_size: 32000
+model_type: unigram
+character_coverage: 0.9995
+user_defined_symbols: ['[CLS]', '[SEP]', '[MASK]', '[PAD]']
+split_digits: False
+pad_piece: <pad>
+unk_piece: <unk>
+bos_piece: <s>
+eos_piece: </s>
+
+模型文件: data/train\spm_model_train_srg.model
+词表文件: data/train\spm_model_train_srg.vocab
